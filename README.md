@@ -8,7 +8,7 @@ The goal was to demonstrate **Path-Based Routing**, **High Availability**, and *
 ---
 
 ## 🏗️ Architecture Design
-![Load Balancer Rules](screenshots/aws-alb-rules.jpg)
+![Load Balancer Rules](Screenshots/aws-alb-rules.jpg)
 
 * **Frontend/Routing:** AWS Application Load Balancer (Layer 7)
 * **Service A (Flights):** Dedicated EC2 instance hosting real-time flight data (`/flights`).
@@ -22,15 +22,15 @@ The goal was to demonstrate **Path-Based Routing**, **High Availability**, and *
 
 ### 1. Flights Microservice
 *Routed via `/flights`*
-![Flights Service](screenshots/service-flights.jpg)
+![Flights Service](Screenshots/service-flights.jpg)
 
 ### 2. Hotels Microservice
 *Routed via `/hotels`*
-![Hotels Service](screenshots/service-hotels.jpg)
+![Hotels Service](Screenshots/service-hotels.jpg)
 
 ### 3. VIP Lounge
 *Routed via `/vip`*
-![VIP Service](screenshots/service-vip.jpg)
+![VIP Service](Screenshots/service-vip.jpg)
 
 ---
 
